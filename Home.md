@@ -1,19 +1,24 @@
 
 # Prerequisites
 
+You must install following to run application:
 1. Java 8
 2. Play Framework - activator
-3. Mongodb
+3. [MongoDB](https://www.mongodb.com/download-center?jmp=docs#community)
 
-You must install mongodb to restore database from 
+Note: mongodb need to install in order to restore database for application.
 
 # Installing Project
 
 ## Import mongo database
 
 First, Open command prompt -> input following:
-`mongorestore --db word_scramble --collection words --drop --dir <bson files>`
+>`mongorestore --db word_scramble --collection words --drop --dir <bson files>`
 
 Note: **<bson files>** here is path of bson file. For example: 
-`mongorestore --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
+> `mongorestore --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
 
+## Run application
+
+Run the following command in currect project folder:
+`activator run`
