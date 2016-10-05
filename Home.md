@@ -1,5 +1,6 @@
+# Word Scramble Game
 
-# Prerequisites
+## Prerequisites
 
 You must install following to run application:
 * Java 8
@@ -8,9 +9,9 @@ You must install following to run application:
 
 Note: mongodb need to install in order to restore database for application.
 
-# Installing Project
+## Installing Project
 
-## Import mongo database
+### Import mongo database
 
 First, Open command prompt -> input following:
 >`mongorestore --db word_scramble --collection words --drop --dir <bson files>`
@@ -18,7 +19,7 @@ First, Open command prompt -> input following:
 Note: **<bson files>** here is path of bson file. For example: 
 > `mongorestore --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
 
-## Run application
+### Run application
 
 Run the following command in currect project folder:
 `activator run`
