@@ -2,9 +2,9 @@
 # Prerequisites
 
 You must install following to run application:
-1. Java 8
-2. Play Framework - activator
-3. [MongoDB](https://www.mongodb.com/download-center?jmp=docs#community)
+* Java 8
+* Play Framework - activator
+* [MongoDB](https://www.mongodb.com/download-center?jmp=docs#community)
 
 Note: mongodb need to install in order to restore database for application.
 
