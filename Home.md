@@ -21,6 +21,7 @@ Note: **<bson files>** here is path of bson file. For example:
 
 If you have different mongodb server, please use this command:
 > `mongorestore --host **<host name>** --port **<port>** --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
+
 and update connection info in **app/dao/DBConnector.java** also.
 
 ### Run application
