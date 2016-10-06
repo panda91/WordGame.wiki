@@ -19,6 +19,9 @@ First, Open command prompt -> input following:
 Note: **<bson files>** here is path of bson file. For example: 
 > `mongorestore --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
 
+If you have different mongodb server, please use this command:
+> `mongorestore --host **<host name>** --port **<port>** --db word_scramble --collection words --drop --dir \db_resource\word_scramble\words.bson`
+
 ### Run application
 
 Run the following command in currect project folder:
